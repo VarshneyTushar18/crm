@@ -153,7 +153,7 @@ export default function CustomerInvoiceTemplate({ data }) {
       <div className="invoice-header">
         <div className="invoice-brand">
           <BrandLogo variant="invoice" src={company.logoUrl || undefined} />
-          <h1 style={{ margin: "10px 0 4px", fontSize: 18 }}>{company.name || "Bright Balustrading"}</h1>
+          <h1 style={{ margin: "10px 0 4px", fontSize: 18 }}>{company.name || "Tech2globe Construction CRM"}</h1>
           {company.address ? <p>{company.address}</p> : null}
           {company.phone ? <p>{company.phone}</p> : null}
           {company.email ? <p>{company.email}</p> : null}

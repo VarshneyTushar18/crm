@@ -1,6 +1,6 @@
 import brandLogo from "@/style/images/tech2globe-logo.png";
 
-export const BRAND_NAME = "Tech2Globe";
+export const BRAND_NAME = "Tech2globe Construction CRM";
 export const BRAND_LOGO = brandLogo;
 
 export const BRAND_LOGO_SIZES = {
