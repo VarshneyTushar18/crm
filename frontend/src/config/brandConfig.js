@@ -1,6 +1,6 @@
-import brandLogo from "@/style/images/bright-balustrading-logo.png";
+import brandLogo from "@/style/images/tech2globe-logo.png";
 
-export const BRAND_NAME = "Bright Balustrading";
+export const BRAND_NAME = "Tech2Globe";
 export const BRAND_LOGO = brandLogo;
 
 export const BRAND_LOGO_SIZES = {

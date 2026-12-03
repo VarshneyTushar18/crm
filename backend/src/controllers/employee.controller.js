@@ -15,7 +15,7 @@ const appointmentLetterDirectory = path.join(
 
 const brandLogoPath = path.resolve(
   __dirname,
-  "../../../frontend/src/style/images/bright-balustrading-logo.png"
+  "../../../frontend/src/style/images/tech2globe-logo.png"
 );
 
 async function loadCompanyLetterhead() {
